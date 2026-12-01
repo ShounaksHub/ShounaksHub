@@ -3,20 +3,42 @@
   <br /><br />
   <p>
     <a href="mailto:shounak.study123@gmail.com">
-      <img src="https://img.shields.io/badge/Email-shounak.study123%40gmail.com-161b22?style=flat-square&logo=gmail&logoColor=e6edf3" alt="Email" />
+      <img src="https://img.shields.io/badge/Email-shounak.study123%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
     </a>
     <a href="https://linkedin.com/in/shounak-saha">
-      <img src="https://img.shields.io/badge/LinkedIn-shounak--saha-161b22?style=flat-square&logo=linkedin&logoColor=58a6ff" alt="LinkedIn" />
+      <img src="https://img.shields.io/badge/LinkedIn-shounak--saha-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
     </a>
     <a href="https://github.com/ShounaksHub?tab=repositories">
-      <img src="https://img.shields.io/badge/NFSU_Gandhinagar-B.Tech--M.Tech_Cybersecurity-161b22?style=flat-square&logo=googlescholar&logoColor=3fb950" alt="NFSU" />
+      <img src="https://img.shields.io/badge/NFSU_Gandhinagar-B.Tech--M.Tech_Cybersecurity-10B981?style=for-the-badge&logo=googlescholar&logoColor=white" alt="NFSU" />
     </a>
   </p>
 </div>
 
 ---
 
-I'm **Shounak Saha**, an Integrated B.Tech–M.Tech Computer Science (Cybersecurity) student at **National Forensic Sciences University (NFSU)**. I build full-stack security tools, deterministic simulation engines, and AI evaluation environments — and I like proving they actually work with real tests, not slides.
+<table>
+  <tr>
+    <td width="64%" valign="top">
+      <h3>👋 Hey, I'm Shounak</h3>
+      <p>
+        Integrated B.Tech–M.Tech Computer Science (<b>Cybersecurity</b>) student at <b>National Forensic Sciences University (NFSU)</b>.
+      </p>
+      <p>
+        I build full-stack security platforms, deterministic sports simulation engines, and AI evaluation environments — and I enjoy breaking my own code with Playwright, Hardhat invariants, and security audits before anyone else can.
+      </p>
+      <ul>
+        <li>🔐 <b>Security &amp; Forensics:</b> W3C Verifiable Credentials, SIWE auth, multimedia deepfake detection, and git-history CTFs.</li>
+        <li>🎮 <b>Deterministic Sims:</b> SplitMix64 cricket &amp; football match engines running in the browser.</li>
+        <li>🌊 <b>High-Stakes GovTech:</b> Flash-flood early-warning &amp; EOC coordination (SIH 2026).</li>
+      </ul>
+    </td>
+    <td width="36%" align="center" valign="middle">
+      <img src="assets/tech-meme.gif" width="100%" style="border-radius: 10px;" alt="Deploying to Production" />
+      <br />
+      <sub><code>git push origin main --force</code> ...jk, we run tests first.</sub>
+    </td>
+  </tr>
+</table>
 
 <div align="center">
   <img src="assets/build-philosophy.svg" alt="How I Build" width="100%" />
@@ -24,7 +46,7 @@ I'm **Shounak Saha**, an Integrated B.Tech–M.Tech Computer Science (Cybersecur
 
 ---
 
-### Shipped Work
+### 🚀 Shipped Work
 
 <table>
   <tr>
@@ -61,7 +83,7 @@ I'm **Shounak Saha**, an Integrated B.Tech–M.Tech Computer Science (Cybersecur
   </tr>
 </table>
 
-### More Projects
+### 🧩 More Projects
 
 | Repository | Stack | What It Does |
 | :--- | :--- | :--- |
@@ -74,15 +96,89 @@ I'm **Shounak Saha**, an Integrated B.Tech–M.Tech Computer Science (Cybersecur
 
 ---
 
-### GitHub Activity
+### 🎨 Tech I Actually Use
+
+<div align="center">
+
+**Languages**
+<br />
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white" alt="Solidity" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
+
+<br /><br />
+
+**Web, Games & APIs**
+<br />
+<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
+<img src="https://img.shields.io/badge/React_19-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" />
+<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+<img src="https://img.shields.io/badge/PixiJS_8-E72264?style=for-the-badge&logo=webgl&logoColor=white" alt="PixiJS" />
+<img src="https://img.shields.io/badge/Leaflet_GIS-199900?style=for-the-badge&logo=leaflet&logoColor=white" alt="Leaflet" />
+<img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" alt="Prisma" />
+
+<br /><br />
+
+**AI, Security & Infra**
+<br />
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
+<img src="https://img.shields.io/badge/Gemini_SDK-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Gemini" />
+<img src="https://img.shields.io/badge/FFmpeg-007808?style=for-the-badge&logo=ffmpeg&logoColor=white" alt="FFmpeg" />
+<img src="https://img.shields.io/badge/Hardhat-FFF100?style=for-the-badge&logo=ethereum&logoColor=black" alt="Hardhat" />
+<img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" alt="Playwright" />
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
+
+</div>
+
+---
+
+### ❓ FAQ
+
+<details>
+  <summary><b>1. Why do you write deterministic sports sims alongside cybersecurity tools?</b></summary>
+  <br />
+  Because deterministic PRNGs (like SplitMix64), strict state machines, and invariant testing are the exact same muscles you use in protocol security and cryptography — except here you also get to watch 22 dots play a 90-minute match at 2 AM.
+</details>
+
+<details>
+  <summary><b>2. What's the deal with <code>after-the-echo</code>?</b></summary>
+  <br />
+  It's a tiny git-forensics puzzle. Everything needed to decrypt <code>archive.enc</code> is hidden in the repository's history — no brute-forcing required, just careful inspection.
+</details>
+
+<details>
+  <summary><b>3. Why W3C Verifiable Credentials + off-chain commitments in CredChain?</b></summary>
+  <br />
+  Putting student names, emails, or grades directly on a public blockchain is a privacy bug, not a feature. Anchoring salted <code>keccak256</code> commitments + revocation status on-chain keeps PII off-chain while letting employers verify degrees wallet-free.
+</details>
+
+<details>
+  <summary><b>4. Are you open to research, internships, or weird ambitious builds?</b></summary>
+  <br />
+  Yes! Especially anything touching application security, digital forensics, AI agent benchmarks, or high-craft product engineering. Reach me at <a href="mailto:shounak.study123@gmail.com">shounak.study123@gmail.com</a>.
+</details>
+
+---
+
+### ☕ Late-Night Ops & GitHub Activity
 
 <div align="center">
   <table>
     <tr>
-      <td align="center" valign="middle">
+      <td width="28%" align="center" valign="middle">
+        <img src="assets/pixel-coder.gif" width="180" style="border-radius: 10px;" alt="Late night coding" />
+        <br />
+        <sub><i>2 AM invariant test debugging</i></sub>
+      </td>
+      <td width="36%" align="center" valign="middle">
         <img src="assets/stats.svg" alt="Shounak's GitHub Stats" />
       </td>
-      <td align="center" valign="middle">
+      <td width="36%" align="center" valign="middle">
         <img src="assets/top-langs.svg" alt="Top Languages" />
       </td>
     </tr>
