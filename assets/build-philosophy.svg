@@ -1,0 +1,36 @@
+<svg width="1100" height="150" viewBox="0 0 1100 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1100" height="150" rx="12" fill="#0d1117" stroke="#30363d"/>
+  <path d="M235 75 H285 M515 75 H565 M795 75 H845" stroke="#30363d" stroke-width="2" stroke-dasharray="4 4"/>
+  <circle r="4" fill="#3fb950">
+    <animateMotion dur="4s" repeatCount="indefinite" path="M235 75 L845 75"/>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.9;1" dur="4s" repeatCount="indefinite"/>
+  </circle>
+
+  <g transform="translate(24, 24)">
+    <rect width="211" height="102" rx="10" fill="#161b22" stroke="#30363d"/>
+    <text x="16" y="30" fill="#3fb950" font-family="ui-monospace, Menlo, monospace" font-size="11.5" font-weight="700">01 / AUDIT FIRST</text>
+    <text x="16" y="56" fill="#f0f6fc" font-family="ui-sans-serif, sans-serif" font-size="14.5" font-weight="600">Threat Model &amp; Test</text>
+    <text x="16" y="78" fill="#8b949e" font-family="ui-sans-serif, sans-serif" font-size="12">Find the real failure modes</text>
+  </g>
+
+  <g transform="translate(285, 24)">
+    <rect width="230" height="102" rx="10" fill="#161b22" stroke="#30363d"/>
+    <text x="16" y="30" fill="#58a6ff" font-family="ui-monospace, Menlo, monospace" font-size="11.5" font-weight="700">02 / DETERMINISM</text>
+    <text x="16" y="56" fill="#f0f6fc" font-family="ui-sans-serif, sans-serif" font-size="14.5" font-weight="600">Reproducible State</text>
+    <text x="16" y="78" fill="#8b949e" font-family="ui-sans-serif, sans-serif" font-size="12">Seeded sims &amp; invariant checks</text>
+  </g>
+
+  <g transform="translate(565, 24)">
+    <rect width="230" height="102" rx="10" fill="#161b22" stroke="#30363d"/>
+    <text x="16" y="30" fill="#d29922" font-family="ui-monospace, Menlo, monospace" font-size="11.5" font-weight="700">03 / REAL UX</text>
+    <text x="16" y="56" fill="#f0f6fc" font-family="ui-sans-serif, sans-serif" font-size="14.5" font-weight="600">Zero Mock Theater</text>
+    <text x="16" y="78" fill="#8b949e" font-family="ui-sans-serif, sans-serif" font-size="12">Real transactions &amp; live telemetry</text>
+  </g>
+
+  <g transform="translate(845, 24)">
+    <rect width="231" height="102" rx="10" fill="#161b22" stroke="#3fb950" stroke-opacity="0.5"/>
+    <text x="16" y="30" fill="#3fb950" font-family="ui-monospace, Menlo, monospace" font-size="11.5" font-weight="700">04 / VERIFY</text>
+    <text x="16" y="56" fill="#f0f6fc" font-family="ui-sans-serif, sans-serif" font-size="14.5" font-weight="600">Ship With Proof</text>
+    <text x="16" y="78" fill="#8b949e" font-family="ui-sans-serif, sans-serif" font-size="12">E2E Playwright + Hardhat runs</text>
+  </g>
+</svg>
