@@ -1,4 +1,6 @@
 <div align="center">
+  <img src="assets/room.svg" alt="Shounak Saha — Animated Pixel Tiny Room (Guwahati weather, live commits, languages, RCB #18 cricket corner & TT table)" width="100%" />
+  <br /><br />
   <img src="assets/header-banner.svg" alt="Shounak Saha — GitHub Profile" width="100%" />
   <br /><br />
   <p>
@@ -7,6 +9,12 @@
     </a>
     <a href="https://linkedin.com/in/shounak-saha">
       <img src="https://img.shields.io/badge/LinkedIn-shounak--saha-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    </a>
+    <a href="https://x.com/shounak_TT">
+      <img src="https://img.shields.io/badge/X-@shounak__TT-000000?style=for-the-badge&logo=x&logoColor=white" alt="X / Twitter" />
+    </a>
+    <a href="https://shounak.tech">
+      <img src="https://img.shields.io/badge/Website-shounak.tech-39FF14?style=for-the-badge&logo=googlechrome&logoColor=0D1117" alt="Website" />
     </a>
     <a href="https://github.com/ShounaksHub?tab=repositories">
       <img src="https://img.shields.io/badge/NFSU_Gandhinagar-B.Tech--M.Tech_Cybersecurity-10B981?style=for-the-badge&logo=googlescholar&logoColor=white" alt="NFSU" />
